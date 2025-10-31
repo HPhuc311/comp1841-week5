@@ -1,0 +1,58 @@
+body {
+  background-color: #f9f9f9;
+  font-family: "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2 {
+  font-weight: 600;
+}
+
+blockquote {
+  background: #fff;
+  border-left: 5px solid #007bff;
+  padding: 15px 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+blockquote footer {
+  text-align: right;
+  font-style: italic;
+  color: #666;
+}
+
+form {
+  margin-top: 10px;
+}
+
+form input[type="submit"] {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+form input[type="submit"]:hover {
+  background-color: #b52a37;
+}
+
+/* Add Joke Form */
+textarea {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+  resize: vertical;
+}
+
+input[type="submit"].btn-add {
+  background-color: #28a745;
+  padding: 10px 20px;
+  font-weight: bold;
+}
